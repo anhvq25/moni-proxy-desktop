@@ -7,24 +7,24 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
-      <title>Version 1.5.0</title>
-      <pubDate>Sat, 22 Aug 2026 09:27:48 +0000</pubDate>
-      <sparkle:version>93</sparkle:version>
-      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <title>Version 1.5.4</title>
+      <pubDate>Sat, 19 Sep 2026 15:31:53 +0000</pubDate>
+      <sparkle:version>99</sparkle:version>
+      <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-        <h3>What's new in 1.5.0</h3>
+        <h3>What's new in 1.5.4</h3>
         <ul>
-          <li><b>Android apps now show their real icons.</b> Traffic from a phone attached over adb used to fall back to coloured letter tiles. Moni Proxy now asks the device for each app's own launcher icon, so the sidebar and the app column look like your phone's home screen.</li>
-          <li><b>Protobuf responses are readable.</b> A binary protobuf body used to be a wall of hex. It now renders as an indented field tree, so captions, IDs and URLs inside it are visible at a glance. Field names stay numeric &mdash; protobuf doesn't carry them on the wire without a .proto.</li>
-          <li><b>Gzipped JSON shows as JSON.</b> Some servers label a gzipped JSON body as protobuf or octet-stream; those were hex-dumped even though they decoded cleanly. The body's actual bytes now decide, so mislabelled responses read properly while genuinely binary ones stay hex.</li>
-          <li><b>Save any response body.</b> The Raw tab has Copy and Save body, writing the original bytes with an extension that matches the encoding &mdash; useful for payloads the app can't decode on its own.</li>
-          <li><b>Config gallery lists every config.</b> A config published as a <code>.config</code> file was being filtered out of the gallery.</li>
-          <li>Also: <code>deflate</code> responses that use a real zlib header now decompress instead of falling back to raw bytes.</li>
+          <li><b>Responses that close instead of announcing a length are captured.</b> When a server sends a body with no <code>Content-Length</code> and no chunked encoding, and simply closes the connection, Moni Proxy used to show an empty <code>200</code>. The body is now read to the close and shown in full.</li>
+          <li><b>Two more "empty 200" cases fixed.</b> The remaining HTTP/2 and Server-Sent Events paths that could surface a response with no body are closed.</li>
+          <li><b>Decrypted bodies are searchable and copyable.</b> A body decrypted through a crypto rule behaved like an opaque blob &mdash; find-in-body skipped it and Copy returned the original ciphertext. It now behaves like any other body.</li>
+          <li><b>Large responses no longer freeze the window.</b> Rendering a 200KB+ JSON body could hang the app; big bodies now render without blocking.</li>
+          <li><b>Honest state for spilled bodies.</b> A body offloaded to disk reported itself as "empty" instead of saying it was spilled.</li>
+          <li>Also: more accurate protocol selection in the codec, a crypto decoding fix for empty patterns, and broader automated test cover across codec, crypto and body framing.</li>
         </ul>
       ]]></description>
-      <enclosure url="https://github.com/anhvq25/moni-proxy-desktop/releases/download/v1.5.0/Moni-Proxy.dmg"
-                 sparkle:edSignature="WVzpjnHzQplWK/doN/Y5vPWw2Do2r8l5Z8uwMQyExuWMuJb0vpYLZfyrIFhwyn+Up7cHmgywxiOCjusuuifXDw==" length="43629102"
+      <enclosure url="https://github.com/anhvq25/moni-proxy-desktop/releases/download/v1.5.4/Moni-Proxy.dmg"
+                 sparkle:edSignature="m9V3NUn0KYVplSdirmS5zOE+O52xrIZ7dFNB++/i4uoyOxwgaQkh/TCPOMpc6zustdTxJuBDy6PLLCsj2QqcAw==" length="43526402"
                  type="application/octet-stream" />
     </item>
   </channel>
