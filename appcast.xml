@@ -7,23 +7,20 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
-      <title>Version 1.5.7</title>
-      <pubDate>Thu, 22 Oct 2026 01:45:53 +0000</pubDate>
-      <sparkle:version>102</sparkle:version>
-      <sparkle:shortVersionString>1.5.7</sparkle:shortVersionString>
+      <title>Version 1.5.8</title>
+      <pubDate>Sun, 25 Oct 2026 14:48:30 +0000</pubDate>
+      <sparkle:version>103</sparkle:version>
+      <sparkle:shortVersionString>1.5.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-        <h3>What's new in 1.5.7</h3>
+        <h3>What's new in 1.5.8</h3>
         <ul>
-          <li><b>AI Assistant (MCP).</b> Let Claude Code, Cursor, VS Code (Copilot), Codex, Gemini CLI or Claude Desktop read the traffic Moni Proxy captures. Turn it on in Settings &rarr; AI Assistant (MCP); the page gives you a ready-to-copy config for each client and turns green when your client connects.</li>
-          <li><b>Read-only and private.</b> The assistant can list, search and inspect requests, bodies and WebSocket frames, see which rules ran, and export cURL &mdash; it cannot change rules or traffic. Credential headers are masked, and the server listens on 127.0.0.1 only.</li>
-          <li><b>Free and Premium.</b> Free includes 25 AI calls a day on the hosts you have unlocked; Premium is unlimited, on every host.</li>
-          <li><b>Long sessions use far less memory.</b> Bodies beyond the most recent 600 requests move to a disk cache and load back instantly when opened.</li>
-          <li><b>WebSocket.</b> Frames no rule changes are forwarded byte-for-byte, so compressed connections are never re-encoded.</li>
+          <li><b>Updates install when you ask.</b> If a new version has already downloaded in the background, the Update button now reads Install &amp; relaunch and installs it right away &mdash; before, it did nothing until you quit the app.</li>
+          <li>Settings shows when an update is downloaded and ready, and the update window opens in front of Moni Proxy instead of behind it.</li>
         </ul>
       ]]></description>
-      <enclosure url="https://github.com/anhvq25/moni-proxy-desktop/releases/download/v1.5.7/Moni-Proxy.dmg"
-                 sparkle:edSignature="jRBtreQSX7WICOMZJ35J5lSjLYyldNr2GTd5Kw1Pe++dAxR7C0Nmh7JkTFTwhsqR5KOJt/wYDCHzzjJhOjyjCw==" length="43667264"
+      <enclosure url="https://github.com/anhvq25/moni-proxy-desktop/releases/download/v1.5.8/Moni-Proxy.dmg"
+                 sparkle:edSignature="4NKMgb+2/i2XHloSlEbbubhCi0xtVzraD+H1VsnGctKKM4VN34kDHmL9wxIMdXYY9225hbv9WNTcxDJgV/KlAA==" length="43688608"
                  type="application/octet-stream" />
     </item>
   </channel>
