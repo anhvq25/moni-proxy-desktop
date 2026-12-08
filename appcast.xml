@@ -7,13 +7,13 @@
     <language>en</language>
     <!-- ITEMS -->
     <item>
-      <title>Version 1.6.5</title>
-      <pubDate>Mon, 30 Nov 2026 09:01:07 +0000</pubDate>
-      <sparkle:version>111</sparkle:version>
-      <sparkle:shortVersionString>1.6.5</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/anhvq25/moni-proxy-desktop/releases/download/v1.6.5/Moni-Proxy.dmg"
-                 sparkle:edSignature="Yk01/4vDTQGLYGrKgHltGH0wEmwkhjufdFEr5o35D72kj4WrPCAfbfsTPdCNzGgj0UQh8vm5+J9S6wBfi7+OCw==" length="44091806"
+      <title>Version 1.6.8</title>
+      <pubDate>Tue, 08 Dec 2026 08:26:53 +0000</pubDate>
+      <sparkle:version>115</sparkle:version>
+      <sparkle:shortVersionString>1.6.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/anhvq25/moni-proxy-desktop/releases/download/v1.6.8/Moni-Proxy.dmg"
+                 sparkle:edSignature="MHxKCQ+lKBT3dRb/kZQIJxXvr8POr7FXTl92xH30IytS7THDCzCwol5Dt4n/b6q+nrlZyK10Wmgtdm5fr109Bw==" length="44097522"
                  type="application/octet-stream" />
     </item>
   </channel>
